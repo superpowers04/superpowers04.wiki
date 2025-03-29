@@ -1,4 +1,5 @@
 [Previous - Some general recommendations](https://github.com/superpowers04/superpowers04/wiki/MC-Some-General-Recommendations)
+
 * [Prism Launcher](https://prismlauncher.org) is programmed in C++ and uses a very simple but powerful UI. This means less of your computers resources go towards rendering an entire webpage(Yes, Modrinth, Normal Minecraft launcher, and Curseforge all use Electron, which is basically Chrome/Chromium with a bunch of extensions)
 * [Prism Launcher](https://prismlauncher.org) isn't locked to a specific mod distribution platform, you can use modpacks from several sources, and install mods directly from both Modrinth and if you need, Curseforge without needing to open a webpage*(if the mod doesn't block downloads from external launchers- yes this is a thing that CurseForge does)
 * [Prism Launcher](https://prismlauncher.org) has a function over form UI. It's not pretty and might be a bit confusing at first but once you get used to it, it's really fast and really nice to use

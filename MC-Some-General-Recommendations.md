@@ -1,4 +1,5 @@
 [Previous - Recommendations On What To Avoid](https://github.com/superpowers04/superpowers04/wiki/MC-Recommendations-On-What-To-Avoid)
+
   > [!NOTE] 
   > You cannot download Curseforge mods from within the Modrinth launcher. You have to add them manually.
 * [Modrinth (Launcher/Mod distribution website)](https://modrinth.com/) -- A replacement for Curseforge, Pretty much all of the mods on this list come from here. It's open source, isn't owned by a cringe corporation, doesn't try to shove it's launcher down your throat and has no 3 second wait for a download.

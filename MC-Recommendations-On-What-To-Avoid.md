@@ -1,4 +1,5 @@
 [Previous - Term Glossary](https://github.com/superpowers04/superpowers04/wiki/MC-Modding-Term-Glossary)
+
 * ### Most minecraft mod downloading sites
 	* A good portion of sites for Minecraft mods have malware or steal mods. I'd only recommend using Modrinth, MCArchive, github and whatever official pages a mod has for downloading from. 
 	* If the mod wasn't released recently then Curseforge might also be a viable option but read the section on curseforge for why I'd advise against this whenever you can  

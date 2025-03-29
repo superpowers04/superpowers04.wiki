@@ -1,4 +1,5 @@
 [Previous - Info](https://github.com/superpowers04/superpowers04/wiki/MC-Info)
+
 Terms often used when refering to Minecraft and/or Modding Minecraft. Many of these explanations are simplified. Most of the links in this section will link to their relevant Wiki article on Wikipedia, or Minecraft.wiki for if you need more information.
 * [Minecraft](https://minecraft.wiki/w/Minecraft) - The game this page is about. Unless specified, I'm usually refering to Minecraft: Java Edition
 * [Mojang](https://en.wikipedia.org/wiki/Mojang) - The company that owns and develops Minecraft
