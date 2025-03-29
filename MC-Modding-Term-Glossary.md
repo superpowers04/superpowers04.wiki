@@ -1,3 +1,4 @@
+[Previous - Info](https://github.com/superpowers04/superpowers04/wiki/MC-Info)
 Terms often used when refering to Minecraft and/or Modding Minecraft. Many of these explanations are simplified. Most of the links in this section will link to their relevant Wiki article on Wikipedia, or Minecraft.wiki for if you need more information.
 * [Minecraft](https://minecraft.wiki/w/Minecraft) - The game this page is about. Unless specified, I'm usually refering to Minecraft: Java Edition
 * [Mojang](https://en.wikipedia.org/wiki/Mojang) - The company that owns and develops Minecraft
@@ -34,3 +35,8 @@ Terms often used when refering to Minecraft and/or Modding Minecraft. Many of th
 * [NeoForge](https://neoforged.net) - A Minecraft Modloader based off of Forge, commonly used for larger content mods on versions newer than 1.20.2.
 * [Fabric](https://minecraft.wiki/w/Mods/Fabric) - A Minecraft Modloader, commonly used for smaller mods and/or versions above 1.13.
 * [OptiFine](https://antifandom.com/ftb/wiki/OptiFine) - The old go-to mod for performance. OptiFine has been mostly been replaced by stuff like Sodium. [Refer to the OptiFine part of the section below for why I and much of the community recommend against OptiFine for newer versions of Minecraft](#optifineon-114-and-above)
+
+
+
+
+[Next - Recommendations On What To Avoid](https://github.com/superpowers04/superpowers04/wiki/MC-Recommendations-On-What-To-Avoid)
