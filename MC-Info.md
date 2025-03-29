@@ -25,4 +25,4 @@ If you want to jump to the recommended mods, you can [click here](https://github
 
 
 
-[ Next - Term Glossary >](https://github.com/superpowers04/superpowers04/wiki/MC-Modding-Term-Glossary)
+[[ Next - Term Glossary > ]](https://github.com/superpowers04/superpowers04/wiki/MC-Modding-Term-Glossary)

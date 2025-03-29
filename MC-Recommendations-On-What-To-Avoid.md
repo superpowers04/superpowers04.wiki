@@ -1,4 +1,4 @@
-[ < Previous - Term Glossary](https://github.com/superpowers04/superpowers04/wiki/MC-Modding-Term-Glossary)
+[[ < Previous - Term Glossary ]](https://github.com/superpowers04/superpowers04/wiki/MC-Modding-Term-Glossary)
 
 * ### Most minecraft mod downloading sites
 	* A good portion of sites for Minecraft mods have malware or steal mods. I'd only recommend using Modrinth, MCArchive, github and whatever official pages a mod has for downloading from. 
@@ -81,4 +81,4 @@
 
 
 
-[ Next - Some general recommendations >](https://github.com/superpowers04/superpowers04/wiki/MC-Some-General-Recommendations)
+[[ Next - Some general recommendations > ]](https://github.com/superpowers04/superpowers04/wiki/MC-Some-General-Recommendations)
