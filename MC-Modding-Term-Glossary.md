@@ -40,4 +40,4 @@ Terms often used when refering to Minecraft and/or Modding Minecraft. Many of th
 
 
 
-[[ Next %1 > ]](https://github.com/superpowers04/superpowers04/wiki/MC-Recommendations-On-What-To-Avoid)
+[[ Next Recommendations On What To Avoid > ]](https://github.com/superpowers04/superpowers04/wiki/MC-Recommendations-On-What-To-Avoid)
