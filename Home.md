@@ -1,1 +1,1 @@
-Welcome to Super's personal Wiki. Here I'll be putting random topics and stuff I want to provide documentation for
+Welcome to Super's personal Wiki. Here I'll be putting random topics and stuff I want to provide documentation for.
