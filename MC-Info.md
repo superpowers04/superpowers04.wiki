@@ -1,6 +1,6 @@
 ***Note this doc/wiki is not affiliated, monitored, or otherwise endorsed by MinecraftHopper, Minecraft Community Support, Prism Launcher, Modrinth, Fabric, Forge, or anyone else. Go to superpowers04 for any questions, support or corrections related to it***
 
-[Mirror of Supers Minecraft Modding Documentation and Lists.md](https://github.com/superpowers04/superpowers04/blob/main/Supers%20Minecraft%20Modding%20Documentation%20and%20Lists.md)
+[Mirror of Supers Minecraft Modding Documentation and Lists.md](https://github.com/superpowers04/superpowers04/blob/main/Supers%20Minecraft%20Modding%20Documentation%20and%20Lists.md) - Some pages might refer to "below", that is refering to a later section.
 
 
 This is just a bunch of personal recommendations, general information, and mod lists for Minecraft that I thought would be useful to have in a doc. so I can easily link to it ~~without retyping why someone shouldn't use Lunar Client every time they ask for help with it~~<br>
