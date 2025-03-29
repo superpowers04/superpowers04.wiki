@@ -40,7 +40,7 @@
 	* Suspicious behavior like obfuscating logs. Fun fact, obfuscating logs can make it difficult or even impossible to troubleshoot what's going on with your game if you encounter an issue
 	* I remember an issue where Lunar Client had broken hit detection for a short period of time, not sure if this was actually true, if so, it shouldn't be editing player behavior
 	* Several people have encountered Lunar Client acting like an Alt account generator, causing the game to disallow them from joining servers. IF you get a "Switch to Mojang Mode" error, that's Lunar Client and you should switch away immediately and change your Microsoft account's password
-	* [Their privacy policy](https://www.lunarclient.com/privacy) is sus as hell, IF you plan on continuing to use lunar client for whatever reason, please please look at it and fully grasp what they're using. Like, A Minecraft client should NEVER need access to your Internet activity, geo-location, phone number, or home address?!?!?!?! WHY IS THIS IN LUNAR CLIENT'S PRIVACY POLICY??!?!?!?
+	* [Their privacy policy](https://www.lunarclient.com/privacy) is suspicious as hell, IF you plan on continuing to use lunar client for whatever reason, please please look at it and fully grasp what they're using. Like, A Minecraft client should NEVER need access to your Internet activity, geo-location, phone number, or home address?!?!?!?! WHY IS THIS IN LUNAR CLIENT'S PRIVACY POLICY??!?!?!?
 	* Refer to [Most "clients"](#most-clients-and-many-launchers)
 * ### TLauncher(Seperate from ATLauncher)
 	* Steals mods
@@ -58,7 +58,7 @@
 
 	If you really want to play the game, I'd really recommend purchasing it if you can. If you really can't buy the game, look towards [luanti(Formerly Minetest)](https://www.luanti.org) or maybe use an open source launcher if you really must. Just be careful and **please don't expect support with pirated or cracked copies of the game**, refer to all of the reasons above for why MCCS, Modded Minecraft and other Discord servers or communities CANNOT help with these launchers even if it wasn't against their rules(Which it is).
 * ### Curseforge
-	* Curseforge has had issues with malware, weird practices(allowed illegal copies of Iris/Sodium for a while) and has been superseded by Modrinth in multiple ways. 
+	* Curseforge has had [issues with malware](https://support.curseforge.com/en/support/solutions/articles/9000228509-june-2023-infected-mods-detection-tool/#What-happened?), weird practices(allowed illegal copies of Iris/Sodium for a while) and has been superseded by Modrinth in multiple ways. 
 	* Curseforge uses anti-competitive behaviors like making it more difficult to install some mods on other launchers by forcing you to manually download the mods, which forces you to wait 10 seconds and such
 	* I'd **only** recommend using curseforge if you can't find a mod on Modrinth or MCArchive, for older versions of the game or if you have to. 
 	* \* If you do use curseforge, I'd recommend downloading the jar for the mod directly or using Prism and recommend against using their launcher
@@ -66,19 +66,18 @@
 	* Has violated Minecraft's EULA several times in the past.
 	* Closed source, basically nobody can see the source code, This is really bad for mod compatibility, which should be a huge worry for a mod that used to be essential for your mod list.
 	* Can cause a lot of issues due to how it changes rendering.
- 	* Sodium/Embeddium provides far better performance and you can find alternatives with more features.
+ 	* Sodium/Embeddium provides far better performance, Iris/Oculus provide better shader support, and you can find alternatives with more features.
 	* Stole a bunch of features from MCPatcher, and STILL brags about making it obsolete on it's website TO THIS DAY(Aug-29-2024)
 		![image](https://github.com/user-attachments/assets/d63fe711-df59-4ed7-98f8-36c8346fc024)
 	* Refer to [Paid Custom Content](#paid-custom-content)
-	* \* Note, if you're using any Minecraft version belore 1.14, most mods usually expect OptiFine and I haven't really seen any alternatives.
+	* \* Note, if you're using any Minecraft version belore 1.14, most mods usually expect OptiFine and I haven't really seen any alternatives. You might be able to find some backports of Sodium like [angelica](https://modrinth.com/mod/angelica) if you do some looking though
 * ### Essential
-	* Most mods that require this will force install it into your Minecraft instance without any permission, in my experience
+	* Most mods that require this will force install it into your Minecraft instance without any consent and doesn't even ask you, in my experience
 	* In my experience every time I've used it, it has installed itself to a seperate folder and you have to go hunting in your .minecraft folder
 	* It adds expensive cosmetics, refer to [Paid Custom Content](#paid-custom-content)
 	* \* Refer to Figura or CPM [below](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations) for a *free* cosmetics alternative and refer to e4mc [below](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations) for hosting alternative
 * ### The default launcher 
 	* It might seem counter-intuitive but the base launcher is honestly pretty unstable and isn't the best for modding
-
 
 
 [[ Next - Some general recommendations > ]](https://github.com/superpowers04/superpowers04/wiki/MC-Some-General-Recommendations)
