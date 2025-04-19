@@ -24,9 +24,9 @@
 	* Some clients and/or launchers will directly login to your account instead of asking for permission using a oAuth token. This means the client has FULL access to your Microsoft account. You can tell if this happens by if DOESN'T ask for a code or open your web browser to sign in. ***If the client you are using requires direct login to your microsoft account, Immediately uninstall the launcher and change your Microsoft Account Password as the client has FULL ACCESS TO YOUR MICROSOFT ACCOUNT AND A MINECRAFT CLIENT OR LAUNCHER SHOULD NEVER NEED THIS*** 
 	* Some clients will ask for administator or superuser access, the vanilla game and mods should *never* require administrator access after installation.
 	* Most clients are closed source, meaning you cannot see the code for the client
-	* These clients directly modify the game's code and could be doing literally anything to your computer. While this is true for mods, usually mods are in atleast some kind of sandbox.
 	* Many clients have some invasive privacy policies where they can collect a lot of information about you that Minecraft itself doesn't even collect. A Minecraft client should NEVER need access to your Internet activity, geo-location, phone number, home address?!?!?!?! WHY IS THIS IN LUNAR CLIENT'S PRIVACY POLICY??!?!?!? THEY CAN EVEN SELL IT TO OTHER COMPANIES?!??!??!?!?!?
-	* Some clients and launchers will obfuscate their code. This makes it harder to figure out why your game crashed, makes it harder to know what the client is ACTUALLY doing
+	* Some clients and launchers will obfuscate their code. This makes it harder to figure out why your game crashed, and makes it harder to know what the client is ACTUALLY doing
+	* You have far more control over what goes into a modpack opposed to a client that might have stolen mods or just edit code without telling you. Mods can also do this but it's easier to avoid them in your own modpack
 	* Many clients contain paid goodies, Refer to [Paid Custom Content](#paid-custom-content)
 * ### Badlion Client
 	* Redistributes and modifies mods (especially OptiFine) without permission from the creators
@@ -58,7 +58,7 @@
 
 	If you really want to play the game, I'd really recommend purchasing it if you can. If you really can't buy the game, look towards [luanti(Formerly Minetest)](https://www.luanti.org) or maybe use an open source launcher if you really must. Just be careful and **please don't expect support with pirated or cracked copies of the game**, refer to all of the reasons above for why MCCS, Modded Minecraft and other Discord servers or communities CANNOT help with these launchers even if it wasn't against their rules(Which it is).
 * ### Curseforge
-	* Curseforge has had [issues with malware](https://support.curseforge.com/en/support/solutions/articles/9000228509-june-2023-infected-mods-detection-tool/#What-happened?), weird practices(allowed illegal copies of Iris/Sodium for a while) and has been superseded by Modrinth in multiple ways. 
+	* Curseforge has had instances of weird practices like allowing illegal copies of Iris/Sodium for a while and has been superseded by Modrinth in multiple ways.
 	* Curseforge uses anti-competitive behaviors like making it more difficult to install some mods on other launchers by forcing you to manually download the mods, which forces you to wait 10 seconds and such
 	* I'd **only** recommend using curseforge if you can't find a mod on Modrinth or MCArchive, for older versions of the game or if you have to. 
 	* \* If you do use curseforge, I'd recommend downloading the jar for the mod directly or using Prism and recommend against using their launcher
