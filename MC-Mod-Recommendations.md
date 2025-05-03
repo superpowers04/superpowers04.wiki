@@ -49,6 +49,7 @@ Mods that can help with performance but might have incompatibilities or whatever
 	* [Better Chunk Loading[Forge/Fabric]](https://www.curseforge.com/minecraft/mc-mods/better-chunk-loading-forge-fabric)
 	* [Recipe Essentials[Forge/Fabric]](https://www.curseforge.com/minecraft/mc-mods/recipe-essentials-forge-fabric)
 	* Better Fps - Render Distance [FORGE](https://www.curseforge.com/minecraft/mc-mods/better-fps-render-distance) / [FABRIC](https://www.curseforge.com/minecraft/mc-mods/better-fps-render-distance-fabric)
+ * [NoMenuBlur](https://modrinth.com/mod/nomenublur) -- Disables the blur on some of the menus and adds configuration options for said menus in 1.21+
  * [Immediately Fast](https://modrinth.com/mod/immediatelyfast) -- This mod can help with FPS, supposedly it has incompatibilities with some mods since it does a lot for rendering. I personally haven't seen any mods have incompatibilities with this mod though
  * [Ferrite Core](https://modrinth.com/mod/ferrite-core) -- Memory Usage optimisations. I've seen a few mods that don't work with this and I've had instances of this mod crashing modpacks
  * [Krypton](https://modrinth.com/mod/krypton)(Fabric) -- Optimises networking stuff, has some incompatibilities with stuff like viafabric(i.e the game will outright crash telling you they're incompatible) 

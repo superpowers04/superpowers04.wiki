@@ -49,7 +49,7 @@
 	* Refer to [Many launchers](#most-clients-and-many-launchers)
 	* Refer to [Pirated Launchers and/or account generators](#pirated-launchers-andor-account-generators)
 	* Tries to profit off of piracy by providing subscriptions and cosmetics that you can recreate for free and end up being more expensive than the actual game. 
-		* Paying for the "Forever plan" in costs about 20 USD. You can buy Minecraft "Standard Edition" for 30 USD. This includes both Java and Bedrock edition. 
+		* Paying for the "Forever plan" on TLauncher costs about 20 USD. You can buy Minecraft "Standard Edition" for 30 USD. This includes both Java and Bedrock edition. 
 		* If you pay for TLaunchers "Popular" 3 month subscription, you will end up spending more money on TLauncher over the course of a year than you would've if you just saved the money and bought  Minecraft "Standard Edition". 
 		* Ironically you'd get better value just saving up and buying the Standard Edition and using Figura, CPM, Ears, or even More Player Models(On really old versions). [Figura](https://modrinth.com/mod/figura) and [CPM](https://modrinth.com/plugin/custom-player-models) allow you to create your own. I even have an example in [my mod recommendations](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations#random-stuff)
 
