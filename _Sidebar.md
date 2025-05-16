@@ -24,7 +24,7 @@
 	* [Curseforge](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#curseforge)
 	* [OptiFine](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#optifine)
 	* [Essential](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#essential)
-	* [The default launcher](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#the-default-launcher)
+	* [The Vanilla Launcher](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#the-vanilla-launcher)
 * [Why I Recommend Prism Launcher](https://github.com/superpowers04/superpowers04/wiki/mc-why-i-recommend-prism-launcher)
 
 

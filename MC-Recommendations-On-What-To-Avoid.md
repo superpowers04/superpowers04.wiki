@@ -100,7 +100,8 @@
 	* In my experience every time I've used it, it has installed itself to a seperate folder and you have to go hunting in your .minecraft folder
 	* It adds expensive cosmetics, refer to [Paid Custom Content](#paid-custom-content)
 	* \* Refer to Figura or CPM [in Mod Recommendations](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations#random-stuff) for a *free* cosmetics alternative and refer to e4mc [in Mod Recommendations](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations#random-stuff) for hosting alternative
-* ### The default launcher 
+<a name="the-default-launcher"></a>
+* ### The Vanilla Launcher
 	* It might seem counter-intuitive but the base launcher is honestly pretty unstable and isn't the best for modding
 
 
