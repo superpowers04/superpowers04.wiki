@@ -1,6 +1,7 @@
 [[ < Previous - Some general recommendations ]](https://github.com/superpowers04/superpowers04/wiki/MC-Some-General-Recommendations)
 
-
+<!-- NAME: Why I Recommend Prism Launcher -->
+<!-- NOINDEX -->
 
 * Prism Launcher is programmed in C++ and uses a very simple but powerful UI. This means less of your computers resources go towards rendering an entire webpage(Yes, Normal Minecraft launcher, and Curseforge use Electron, which is basically Chrome/Chromium with a bunch of extensions. Modrinth uses tauri, which could be faster than Electron but I'm not sure)
 * Prism Launcher isn't locked to a specific mod distribution platform, you can use modpacks from several sources, and install mods directly from both Modrinth and if you need, Curseforge without needing to open a webpage*(if the mod doesn't block downloads from external launchers- yes this is a thing that CurseForge does, Prism can't bypass it else they risk getting their API Key revoked)

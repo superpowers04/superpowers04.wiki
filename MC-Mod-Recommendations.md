@@ -1,4 +1,5 @@
 [[ < Previous - Why I Recommend Prism Launcher ]](https://github.com/superpowers04/superpowers04/wiki/MC-Why-I-Recommend-Prism-Launcher)
+<!-- NAME: Mod Recommendations -->
 
 # Which modloader to use?
 I'd go by what you're expecting out of it

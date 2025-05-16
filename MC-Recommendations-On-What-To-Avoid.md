@@ -1,5 +1,7 @@
 [[ < Previous - Term Glossary ]](https://github.com/superpowers04/superpowers04/wiki/MC-Modding-Term-Glossary)
+<!-- NAME: Recommendations On What To Avoid -->
 
+<a name="mod-sites"></a>
 * ### Most minecraft mod downloading sites
 	* A good portion of sites for Minecraft mods have malware or steal mods. I'd only recommend using Modrinth, MCArchive, github and whatever official pages a mod has for downloading from. 
 	* If the mod wasn't released recently then Curseforge might also be a viable option but read the section on curseforge for why I'd advise against this whenever you can  
@@ -8,10 +10,13 @@
 	* I've personally had it mess up my network drivers since it installs a network driver to function
 	* Acts as a VPN
 	* See [E4MC](https://modrinth.com/mod/e4mc) or [playit.gg](https://playit.gg) for alternatives
+
+<a name="vpn"></a>
 * ### Literally any VPN
 	* VPNs have a history of messing up how Minecraft sends packets, this can actually get you banned from servers in some cases
 	* VPNs change how servers identify you by changing your IP, this could theroetically make you suffer a ban from the server detecting it or someone else getting IP banned and then you unluckily getting the IP that was banned
 	* If you're using a VPN for security reasons, refer to [this video by Tom Scott](https://www.youtube.com/watch?v=WVDQEoe6ZWY)
+<a name="mcleaks"></a>
 * ### MCLeaks/TheAltening
 	* Stolen/Illegal account generator. 
 	* \* Follow [this Minecraft Hopper article](https://minecrafthopper.net/help/hosts-file/) for fix/removal
@@ -20,7 +25,9 @@
 	* This includes OptiFine, Essential, Badlion, Feather and Lunar from what I know.
 	* I'm honestly not sure why these mods aren't taken down. My assumption is either too much of a PR disaster with some of these, or not worth it. Interestingly, Mojang actually did send a cease and desist to [Physics mod](https://minecraftphysicsmod.com) for having a patreon paid version so I'm not completely sure
 	* \* Refer to Figura or CPM [in Mod Recommendations](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations#random-stuff) for *free* cosmetic alternatives and an example of Figura.
-* ### Most "clients" and many launchers
+<a name="many-launchers"></a>
+<a name="clients"></a>
+* ### Most "clients" and many launchers <!-- hname: Most Clients/Launchers hlink: clients -->
 	* Some clients and/or launchers will directly login to your account instead of asking for permission using a oAuth token. This means the client has FULL access to your Microsoft account. You can tell if this happens by if DOESN'T ask for a code or open your web browser to sign in. ***If the client you are using requires direct login to your microsoft account, Immediately uninstall the launcher and change your Microsoft Account Password as the client has FULL ACCESS TO YOUR MICROSOFT ACCOUNT AND A MINECRAFT CLIENT OR LAUNCHER SHOULD NEVER NEED THIS*** 
 	* Some clients will ask for administator or superuser access, the vanilla game and mods should *never* require administrator access after installation.
 	* Most clients are closed source, meaning you cannot see the code for the client
@@ -28,26 +35,30 @@
 	* Some clients and launchers will obfuscate their code. This makes it harder to figure out why your game crashed, and makes it harder to know what the client is ACTUALLY doing
 	* You have far more control over what goes into a modpack opposed to a client that might have stolen mods or just edit code without telling you. Mods can also do this but it's easier to avoid them in your own modpack
 	* Many clients contain paid goodies, Refer to [Paid Custom Content](#paid-custom-content)
+<a name="badlion"></a>
 * ### Badlion Client
 	* Redistributes and modifies mods (especially OptiFine) without permission from the creators
 	* It has an anticheat that runs in the background with driver level permissions 24/7 WHICH NO MINECRAFT CLIENT SHOULD REQUIRE
-	* Refer to [Most "clients"](#most-clients-and-many-launchers)
+	* Refer to [Most "clients"](#clients)
+<a name="feather"></a>
 * ### Feather Client
 	* Steals mods/has stolen mods in the past and has modified them, which could cause issues and is definitely suspicious
 	* Obfuscates code
-	* Refer to [Most "clients"](#most-clients-and-many-launchers)
+	* Refer to [Most "clients"](#clients)
+<a name="lunar"></a>
 * ### Lunar Client
 	* Suspicious behavior like obfuscating logs. Fun fact, obfuscating logs can make it difficult or even impossible to troubleshoot what's going on with your game if you encounter an issue
 	* I remember an issue where Lunar Client had broken hit detection for a short period of time, not sure if this was actually true, if so, it shouldn't be editing player behavior
 	* Several people have encountered Lunar Client acting like an Alt account generator, causing the game to disallow them from joining servers. IF you get a "Switch to Mojang Mode" error, that's Lunar Client.. You should switch away immediately and change your Microsoft account's password
 	* [Their privacy policy](https://www.lunarclient.com/privacy) is suspicious as hell, IF you plan on continuing to use lunar client for whatever reason, please please look at it and fully grasp what they're using. Like, A Minecraft client should NEVER need access to your Internet activity, geo-location, phone number, or home address?!?!?!?! WHY IS THIS IN LUNAR CLIENT'S PRIVACY POLICY??!?!?!?
 	* Refer to [Most "clients"](#most-clients-and-many-launchers)
-* ### TLauncher(Seperate from ATLauncher)
+<a name="tlauncher"></a>
+* ### TLauncher(Seperate from ATLauncher)  <!-- hname: TLauncher hlink: tlauncher -->
 	* Steals mods
 	* FROM MY OWN PERSONAL TESTING, it installs suspicious certificates authorities(? I think, I genuinely can't remember) onto your computer. IF I am correct and the certificate authority thing is true, TLauncher can preform Man In The Middle attacks on your computer. [Computerphile has a video explaining how these work](https://www.youtube.com/watch?v=-enHfpHMBo4)
 	* Stole the name and some other drama with TL Legacy/TL Legacy Launcher
-	* Refer to [Many launchers](#most-clients-and-many-launchers)
-	* Refer to [Pirated Launchers and/or account generators](#pirated-launchers-andor-account-generators)
+	* Refer to [Many launchers](#clients)
+	* Refer to [Pirated Launchers and/or account generators](#piracy)
 	* Tries to profit off of piracy by providing subscriptions and cosmetics that you can recreate for free and end up being more expensive than the actual game. 
 		* Paying for the "Forever plan" on TLauncher costs about 20 USD. You can buy Minecraft "Standard Edition" for 30 USD. This includes both Java and Bedrock edition. 
 		* If you pay for TLaunchers "Popular" 3 month subscription, you will end up spending more money on TLauncher over the course of a year than you would've if you just saved the money and bought  Minecraft "Standard Edition". 
@@ -55,11 +66,14 @@
 
 	* I cannot stress enough, please do NOT use TLauncher. I know that if you're using this, I'm NOT going to convince you to buy the game, but there's so many better ways to play Minecraft that don't involve feeding into this disgusting company
 	* \* Modrinth and Prism launcher are good alternatives
-* ### Pirated Launchers and/or account generators
+<a name="pirate"></a>
+<a name="piracy"></a>
+<a name="pirate-launchers"></a>
+* ### Pirated Launchers and/or account generators <!-- hname: Pirated Launchers/Account Generators hlink: piracy -->
 	* Some of these launchers or account generators might modify system files. Ironically, you actually don't need to modify ANY system files to play the game for free so any launchers doing this are probably doing it for malicious reasons
 	* Some of these launchers will use their own jars and libraries, This absurdly bad because it makes the game less stable
 	* Some of these launchers are closed source which is not good usually
-	* Refer to [Many launchers](#most-clients-and-many-launchers) as many pirated launchers will do stuff in this category and some will even try to get money out of it like TLauncher
+	* Refer to [Many launchers](#many-launchers) as many pirated launchers will do stuff in this category and some will even try to get money out of it like TLauncher
 	* While some people may argue that "Microsoft doesn't need anymore money" or something similar. Sadly the fact of the matter is, to ***legally*** play Minecraft, you need to buy it from [minecraft.net](https://minecraft.net) or buy a gamecard for it from a authorized retailer like Walmart or Amazon. There's nothing we can really LEGALLY do about this
 	* Most communities are UNABLE To help with a pirated copy of the game. We do not know what your launcher is doing to bypass authentication and that can cause problems. On top of that, it is quite literally ILLEGAL for us to help. *Some* of us genuinely do want to help you but we quite literally can't.
 
@@ -69,7 +83,9 @@
 	* Curseforge uses anti-competitive behaviors like making it more difficult to install some mods on other launchers by forcing you to manually download the mods, which forces you to wait 10 seconds and such
 	* I'd **only** recommend using curseforge if you can't find a mod on Modrinth or MCArchive, for older versions of the game or if you have to. 
 	* \* If you do use curseforge, I'd recommend downloading the jar for the mod directly or using Prism and recommend against using their launcher
-* ### OptiFine(On 1.14 and above\*)
+
+<a name="optifine"></a>
+* ### OptiFine(On 1.14 and above\*) <!-- hname: OptiFine hlink: optifine -->
 	* Has violated Minecraft's EULA several times in the past.
 	* Closed source, basically nobody can see the source code, This is really bad for mod compatibility, which should be a huge worry for a mod that used to be essential for your mod list.
 	* Can cause a lot of issues due to how it changes rendering.
