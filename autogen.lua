@@ -7,7 +7,12 @@ local function linkify(name)
 	return name:gsub(' ','-'):gsub('.',function(a) return a:lower() end):gsub('[^-_a-z0-9]','')
 end
 local link = "https://github.com/superpowers04/superpowers04/wiki/"
+filelist = {}
 for file in files:gmatch('[^\n]+.md') do
+	filelist[#filelist+1] = file
+end
+table.sort(filelist)
+for _,file in pairs(filelist) do
 	local contents = io.open(file,'r'):read('*a')
 	local name = contents:match('<!%-%- NAME ?: ?(.-) %-%->')
 	if name then

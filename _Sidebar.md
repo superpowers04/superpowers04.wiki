@@ -1,7 +1,5 @@
 ## Minecraft Modding Information 
-* [Why I Recommend Prism Launcher](https://github.com/superpowers04/superpowers04/wiki/mc-why-i-recommend-prism-launcher)
 * [Info](https://github.com/superpowers04/superpowers04/wiki/mc-info)
-* [Term Glossary](https://github.com/superpowers04/superpowers04/wiki/mc-modding-term-glossary)
 * [Mod Recommendations](https://github.com/superpowers04/superpowers04/wiki/mc-mod-recommendations)
 	* [Which modloader to use](https://github.com/superpowers04/superpowers04/wiki/mc-mod-recommendations#which-modloader-to-use)
 	* [Required](https://github.com/superpowers04/superpowers04/wiki/mc-mod-recommendations#required)
@@ -10,6 +8,7 @@
 	* [Extra Performance Stuff](https://github.com/superpowers04/superpowers04/wiki/mc-mod-recommendations#extra-performance-stuff)
 	* [OptiFine features](https://github.com/superpowers04/superpowers04/wiki/mc-mod-recommendations#optifine-features)
 	* [Random stuff](https://github.com/superpowers04/superpowers04/wiki/mc-mod-recommendations#random-stuff)
+* [Term Glossary](https://github.com/superpowers04/superpowers04/wiki/mc-modding-term-glossary)
 * [Recommendations On What To Avoid](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid)
 	* [Most minecraft mod downloading sites](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#most-minecraft-mod-downloading-sites)
 	* [Hamachi](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#hamachi)
@@ -26,6 +25,7 @@
 	* [OptiFine](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#optifine)
 	* [Essential](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#essential)
 	* [The default launcher](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#the-default-launcher)
+* [Why I Recommend Prism Launcher](https://github.com/superpowers04/superpowers04/wiki/mc-why-i-recommend-prism-launcher)
 
 
 
