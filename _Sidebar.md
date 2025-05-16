@@ -10,7 +10,7 @@
 	* [Random stuff](https://github.com/superpowers04/superpowers04/wiki/mc-mod-recommendations#random-stuff)
 * [Term Glossary](https://github.com/superpowers04/superpowers04/wiki/mc-modding-term-glossary)
 * [Recommendations On What To Avoid](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid)
-	* [Most minecraft mod downloading sites](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#most-minecraft-mod-downloading-sites)
+	* [Most Mod Download Websites](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#mod-sites)
 	* [Hamachi](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#hamachi)
 	* [Literally any VPN](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#literally-any-vpn)
 	* [MCLeaks](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#mcleaks)
