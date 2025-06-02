@@ -50,6 +50,7 @@ Mods that can help with performance but might have incompatibilities or whatever
 	* [Better Chunk Loading[Forge/Fabric]](https://www.curseforge.com/minecraft/mc-mods/better-chunk-loading-forge-fabric)
 	* [Recipe Essentials[Forge/Fabric]](https://www.curseforge.com/minecraft/mc-mods/recipe-essentials-forge-fabric)
 	* Better Fps - Render Distance [FORGE](https://www.curseforge.com/minecraft/mc-mods/better-fps-render-distance) / [FABRIC](https://www.curseforge.com/minecraft/mc-mods/better-fps-render-distance-fabric)
+ * [Spark](https://modrinth.com/mod/spark) -- While not explicitly a performance mod, it has a profiler that can be used to figure out what mods are causing lag
  * [NoMenuBlur](https://modrinth.com/mod/nomenublur) -- Disables the blur on some of the menus and adds configuration options for said menus in 1.21+
  * [Immediately Fast](https://modrinth.com/mod/immediatelyfast) -- This mod can help with FPS, supposedly it has incompatibilities with some mods since it does a lot for rendering. I personally haven't seen any mods have incompatibilities with this mod though
  * [Ferrite Core](https://modrinth.com/mod/ferrite-core) -- Memory Usage optimisations. I've seen a few mods that don't work with this and I've had instances of this mod crashing modpacks
@@ -60,7 +61,7 @@ Mods that can help with performance but might have incompatibilities or whatever
  * [Bobby](https://modrinth.com/mod/bobby) -- Allows for render distances greater than the server's view-distance setting by caching chunks and using the cache. In some ways, this could theroetically help with network issues
  * [Raknetify](https://modrinth.com/plugin/raknetify)(Fabric/Spigot) -- A mod/plugin that allows you to join servers with the mod via raknet. This can supposedly help with network instability but I've never tried it
  * [Not Enough Recipe Book(Required on server and Client and EMI+JEI recommended)](https://modrinth.com/mod/nerb) -- A mod that removes the recipe book from the game, the game stores ALL of your recipes in your NBT which can cause network lag and Minecraft isn't exactly optimised at handling recipes either. Note that if you still want recipes you'll need EMI or JEI
- * [EMI, Only helpful if using with the above](https://modrinth.com/mod/emi) -- EMI is basically Not Enough Items ported to modern versions of Minecraft. For better mod compatibility, you'll probably also want [Just Enough Items](https://modrinth.com/mod/jei), While they technically do the same thing, EMI has more customization options and (in my experience) is lighter than JEI. EMI will basically use JEI to support more mods without actually using JEI if that makes sense
+ * [EMI, Only really gives performance if using with the above](https://modrinth.com/mod/emi) -- EMI is basically Not Enough Items ported to modern versions of Minecraft. For better mod compatibility, you'll probably also want [Just Enough Items](https://modrinth.com/mod/jei), While they technically do the same thing, EMI has more customization options and (in my experience) is lighter than JEI. EMI will basically use JEI to support more mods without actually using JEI if that makes sense
 
 # OptiFine features
 OptiFine features ported over to Sodium and Iris
