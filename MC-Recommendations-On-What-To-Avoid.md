@@ -51,6 +51,7 @@
 	* Suspicious behavior like obfuscating logs. Fun fact, obfuscating logs can make it difficult or even impossible to troubleshoot what's going on with your game if you encounter an issue
 	* I remember an issue where Lunar Client had broken hit detection for a short period of time, not sure if this was actually true, if so, it shouldn't be editing player behavior
 	* Several people have encountered Lunar Client acting like an Alt account generator, causing the game to disallow them from joining servers. IF you get a "Switch to Mojang Mode" error, that's Lunar Client.. You should switch away immediately and change your Microsoft account's password
+	* It's possible this has changed but I recall Lunar Client using your normal .minecraft folder. This is extremely bad practice because if Lunar Client breaks somehow, it can clash with the normal launcher and either cause the launcher to exhibit the same issues or just cause other issues in general.
 	* [Their privacy policy](https://www.lunarclient.com/privacy) is suspicious as hell, IF you plan on continuing to use lunar client for whatever reason, please please look at it and fully grasp what they're using. Like, A Minecraft client should NEVER need access to your Internet activity, geo-location, phone number, or home address?!?!?!?! WHY IS THIS IN LUNAR CLIENT'S PRIVACY POLICY??!?!?!?
 	* Refer to [Most "clients"](#most-clients-and-many-launchers)
 <a name="tlauncher"></a>
