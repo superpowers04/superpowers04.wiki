@@ -14,7 +14,7 @@
 * Prism Launcher is the only Minecraft launcher to have an [Archlinux repo package](https://archlinux.org/packages/?sort=&q=minecraft)
 
 [You can grab Prism Launcher from their website](https://prismlauncher.org) 
-However if Prism Launcher is too uncomfortable for you. 
+However if Prism Launcher is too uncomfortable for you: 
 * [Modrinth app](https://modrinth.com/app) might be a good alternative. 
 * [ATLauncher](https://atlauncher.com) - While I've also ***heard*** good things about ATLauncher, but I've never really used it and in my experience it's been very unpleasant with clunky UI and features missing from Prism Launcher or Modrinth
 
