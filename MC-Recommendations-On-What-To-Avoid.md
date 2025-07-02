@@ -100,6 +100,7 @@
 	* Most mods that require this will force install it into your Minecraft instance without any consent and doesn't even ask you, in my experience
 	* In my experience every time I've used it, it has installed itself to a seperate folder and you have to go hunting in your .minecraft folder
 	* It adds expensive cosmetics, refer to [Paid Custom Content](#paid-custom-content)
+	* https://notessential.blurry.gay is a good resource for reasons why not to use essential and some alternatives to it
 	* \* Refer to Figura or CPM [in Mod Recommendations](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations#random-stuff) for a *free* cosmetics alternative and refer to e4mc [in Mod Recommendations](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations#random-stuff) for hosting alternative
 <a name="the-default-launcher"></a>
 * ### The Vanilla Launcher

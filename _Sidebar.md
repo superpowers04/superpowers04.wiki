@@ -26,6 +26,7 @@
 	* [Essential](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#essential)
 	* [The Vanilla Launcher](https://github.com/superpowers04/superpowers04/wiki/mc-recommendations-on-what-to-avoid#the-vanilla-launcher)
 * [Why I Recommend Prism Launcher](https://github.com/superpowers04/superpowers04/wiki/mc-why-i-recommend-prism-launcher)
+* [Reasons to AVOID video guides](https://github.com/superpowers04/superpowers04/wiki/why-not-to-use-video-guides)
 
 
 
