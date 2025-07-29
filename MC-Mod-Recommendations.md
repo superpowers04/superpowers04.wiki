@@ -10,6 +10,13 @@ I'd go by what you're expecting out of it
 
 Ultimately it comes down to which mods you want to use. Some mods only work on Fabric, some on Forge and some of them work using Syntra connector on Forge.
 
+
+# Vulkan
+
+Minecraft(As of 1.21.5) mostly relies on OpenGL, OpenGL doesn't provide the best performance with modern hardware.<br>
+[VulkanMod](https://modrinth.com/mod/vulkanmod) is a mod that rewrites Minecraft's rendering to use Vulkan instead of OpenGL. This can net a MASSIVE improvement in FPS. [BUT a lot of mods will NOT support Vulkan](https://github.com/xCollateral/VulkanMod/discussions/226) and shaders are not compatible as they're OpenGL specific<br>
+I'd recommend trying vulkan mod FIRST to see if it even gains you a performance boost, and if you decide to use it, try adding mods in with the knowledge that some of them probably won't work.
+
 # Required(Fabric)
 ### [Fabric Loader Only](https://fabricmc.net/use/installer/)
 Practically required mods for Fabric. 
