@@ -102,6 +102,14 @@
 	* It adds expensive cosmetics, refer to [Paid Custom Content](#paid-custom-content)
 	* https://notessential.blurry.gay is a good resource for reasons why not to use essential and some alternatives to it
 	* \* Refer to Figura or CPM [in Mod Recommendations](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations#random-stuff) for a *free* cosmetics alternative and refer to e4mc [in Mod Recommendations](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations#random-stuff) for hosting alternative
+* ### MCreator
+	While there is technically nothing wrong with just using mcreator. I'd recommend against using it since: 
+	* It's known to generate really weird code
+	* It uses reflection in places it doesn't need to(Basically, reflection is really slow compared to just directly accessing things. Instead of just doing Object -> Field, it'll *i think* have to do something like Object -> Class -> getField -> Field )
+	* In my experience, usually mods made with it are more unstable than mods made directly in Java or Kotlin
+	If possible, I'd honestly recommend learning Java over using MCreator. 
+	[Fabric](https://fabricmc.net/develop/) and [Neoforge](https://docs.neoforged.net/docs/gettingstarted/) have guides and documentation for starting out
+	
 <a name="the-default-launcher"></a>
 * ### The Vanilla Launcher
 	* It might seem counter-intuitive but the base launcher is honestly pretty unstable and isn't the best for modding
