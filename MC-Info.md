@@ -14,14 +14,14 @@ Since these are all my own recommendations, there WILL be opinions listed consta
 > <sub>I've seen far too many videos edit the files of mods or the game for no reason. If possible look for a *recent* text tutorial for something instead of a Youtube video from 2011 that's filmed using unregistered hypercam on a Windows XP machine</sub>
 
 ## Index 
-* [Info](https://github.com/superpowers04/superpowers04/wiki/MC-Info)
-* [Term Glossary](https://github.com/superpowers04/superpowers04/wiki/MC-Modding-Term-Glossary)
-* [Recommendations On What To Avoid](https://github.com/superpowers04/superpowers04/wiki/MC-Recommendations-On-What-To-Avoid)
-* [Some general recommendations](https://github.com/superpowers04/superpowers04/wiki/MC-Some-General-Recommendations)
-* [Why I Recommend Prism Launcher](https://github.com/superpowers04/superpowers04/wiki/MC-Why-I-Recommend-Prism-Launcher)
-* [Mod Recommendations](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations)
+* [Info](MC-Info)
+* [Term Glossary](MC-Modding-Term-Glossary)
+* [Recommendations On What To Avoid](MC-Recommendations-On-What-To-Avoid)
+* [Some general recommendations](MC-Some-General-Recommendations)
+* [Why I Recommend Prism Launcher](MC-Why-I-Recommend-Prism-Launcher)
+* [Mod Recommendations](MC-Mod-Recommendations)
 
-If you want to jump to the recommended mods, you can [click here](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations#requiredfabric)
+If you want to jump to the recommended mods, you can [click here](MC-Mod-Recommendations#requiredfabric)
 # Some helpful resources
 * [OptiFine Alternatives by LambdAurora](https://github.com/LambdAurora/OptiFine_alternatives)
 * [Minecraft Community Support](https://discord.gg/58Sxm23)
@@ -29,4 +29,4 @@ If you want to jump to the recommended mods, you can [click here](https://github
 
 
 
-[[ Next - Term Glossary > ]](https://github.com/superpowers04/superpowers04/wiki/MC-Modding-Term-Glossary)
+[[ Next - Term Glossary > ]](MC-Modding-Term-Glossary)

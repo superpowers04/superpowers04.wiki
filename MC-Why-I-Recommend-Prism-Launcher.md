@@ -1,4 +1,4 @@
-[[ < Previous - Some general recommendations ]](https://github.com/superpowers04/superpowers04/wiki/MC-Some-General-Recommendations)
+[[ < Previous - Some general recommendations ]](MC-Some-General-Recommendations)
 
 <!-- NAME: Why I Recommend Prism Launcher -->
 <!-- NOINDEX -->
@@ -18,4 +18,4 @@ However if Prism Launcher is too uncomfortable for you:
 * [Modrinth app](https://modrinth.com/app) might be a good alternative. 
 * [ATLauncher](https://atlauncher.com) - While I've also ***heard*** good things about ATLauncher, I've never really used it. In my short experience it's been very unpleasant to use with its clunky UI and features missing from Prism Launcher or Modrinth
 
-[[ Next - Mod Recommendations > ]](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations)
+[[ Next - Mod Recommendations > ]](MC-Mod-Recommendations)

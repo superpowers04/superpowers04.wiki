@@ -1,4 +1,4 @@
-[[ < Previous - Recommendations On What To Avoid ]](https://github.com/superpowers04/superpowers04/wiki/MC-Recommendations-On-What-To-Avoid)
+[[ < Previous - Recommendations On What To Avoid ]](MC-Recommendations-On-What-To-Avoid)
 
 <!-- name: General Recommendations -->
 <!-- NOINDEX -->
@@ -14,4 +14,4 @@
 * [MCArchive (Mod archival website)](https://mcarchive.net) -- A archive of older Minecraft mods, it's open source and maintained by the community. It gives links to the original download if it's still available, links to the author and doesn't have any ads
 * [Stop Mod Reposts (Browser extension)](https://stopmodreposts.org) -- While not currently being maintained, this is an extension that warns you if you're going on a page known for reposting mods. It also contains ratings for how malicious some pages are 
 
-[[ Next - Why I Recommend Prism Launcher > ]](https://github.com/superpowers04/superpowers04/wiki/MC-Why-I-Recommend-Prism-Launcher)
+[[ Next - Why I Recommend Prism Launcher > ]](MC-Why-I-Recommend-Prism-Launcher)

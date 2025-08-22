@@ -1,4 +1,4 @@
-[[ < Previous - Term Glossary ]](https://github.com/superpowers04/superpowers04/wiki/MC-Modding-Term-Glossary)
+[[ < Previous - Term Glossary ]](MC-Modding-Term-Glossary)
 <!-- NAME: Recommendations On What To Avoid -->
 
 <a name="mod-sites"></a>
@@ -25,7 +25,7 @@
 	* Things like paid cosmetics are against [Minecraft's End User License Agreement](https://www.minecraft.net/en-us/eula). Refer to ```Any Mods you create for Minecraft: Java Edition from scratch belong to you (including pre-run Mods and in-memory Mods) and you can do whatever you want with them, as long as you don't sell them for money / try to make money from them and so long as you don’t distribute Modded Versions of the game```. Although from what I can tell, they aren't in violation of the [Minecraft Usage Guidelines](https://www.minecraft.net/en-us/usage-guidelines), so from my understanding, they technically aren't doing anything wrong but I'm going to keep this here anyways :3
 	* This includes OptiFine, Essential, Badlion, Feather and Lunar from what I know.
 	* I'm honestly not sure why these mods aren't taken down. My assumption is either too much of a PR disaster with some of these, or not worth it. Interestingly, Mojang actually did send a cease and desist to [Physics mod](https://minecraftphysicsmod.com) for having a patreon paid version so I'm not completely sure
-	* \* Refer to Figura or CPM [in Mod Recommendations](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations#random-stuff) for *free* cosmetic alternatives and an example of Figura.
+	* \* Refer to Figura or CPM [in Mod Recommendations](MC-Mod-Recommendations#random-stuff) for *free* cosmetic alternatives and an example of Figura.
 <a name="many-launchers"></a>
 <a name="clients"></a>
 * ### Most "clients" and many launchers <!-- hname: Most Clients/Launchers hlink: clients -->
@@ -64,7 +64,7 @@
 	* Tries to profit off of piracy by providing subscriptions and cosmetics that you can recreate for free and end up being more expensive than the actual game. 
 		* Paying for the "Forever plan" on TLauncher costs about 20 USD. You can buy Minecraft "Standard Edition" for 30 USD. This includes both Java and Bedrock edition. 
 		* If you pay for TLaunchers "Popular" 3 month subscription, you will end up spending more money on TLauncher over the course of a year than you would've if you just saved the money and bought  Minecraft "Standard Edition". 
-		* Ironically you'd get better value just saving up and buying the Standard Edition and using Figura, CPM, Ears, or even More Player Models(On really old versions). [Figura](https://modrinth.com/mod/figura) and [CPM](https://modrinth.com/plugin/custom-player-models) allow you to create your own. I even have an example in [my mod recommendations](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations#random-stuff)
+		* Ironically you'd get better value just saving up and buying the Standard Edition and using Figura, CPM, Ears, or even More Player Models(On really old versions). [Figura](https://modrinth.com/mod/figura) and [CPM](https://modrinth.com/plugin/custom-player-models) allow you to create your own. I even have an example in [my mod recommendations](MC-Mod-Recommendations#random-stuff)
 
 	* I cannot stress enough, please do NOT use TLauncher. I know that if you're using this, I'm NOT going to convince you to buy the game, but there's so many better ways to play Minecraft that don't involve feeding into this disgusting company
 	* \* Modrinth and Prism launcher are good alternatives
@@ -101,7 +101,7 @@
 	* In my experience every time I've used it, it has installed itself to a seperate folder and you have to go hunting in your .minecraft folder
 	* It adds expensive cosmetics, refer to [Paid Custom Content](#paid-custom-content)
 	* https://notessential.blurry.gay is a good resource for reasons why not to use essential and some alternatives to it
-	* \* Refer to Figura or CPM [in Mod Recommendations](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations#random-stuff) for a *free* cosmetics alternative and refer to e4mc [in Mod Recommendations](https://github.com/superpowers04/superpowers04/wiki/MC-Mod-Recommendations#random-stuff) for hosting alternative
+	* \* Refer to Figura or CPM [in Mod Recommendations](MC-Mod-Recommendations#random-stuff) for a *free* cosmetics alternative and refer to e4mc [in Mod Recommendations](MC-Mod-Recommendations#random-stuff) for hosting alternative
 * ### MCreator
 	While there is technically nothing wrong with just using mcreator. I'd recommend against using it since: 
 	* It's known to generate really weird code
@@ -115,4 +115,4 @@
 	* It might seem counter-intuitive but the base launcher is honestly pretty unstable and isn't the best for modding
 
 
-[[ Next - Some general recommendations > ]](https://github.com/superpowers04/superpowers04/wiki/MC-Some-General-Recommendations)
+[[ Next - Some general recommendations > ]](MC-Some-General-Recommendations)

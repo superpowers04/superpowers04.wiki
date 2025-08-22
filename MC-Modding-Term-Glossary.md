@@ -1,4 +1,4 @@
-[[ < Previous - Info ]](https://github.com/superpowers04/superpowers04/wiki/MC-Info)
+[[ < Previous - Info ]](MC-Info)
 
 <!-- NAME: Term Glossary -->
 
@@ -38,9 +38,9 @@ Terms often used when refering to Minecraft and/or Modding Minecraft. Many of th
 * [Forge](https://minecraft.wiki/w/Mods/Forge) - A Minecraft Modloader, commonly used for larger content mods and/or versions below 1.13.
 * [NeoForge](https://neoforged.net) - A Minecraft Modloader based off of Forge, commonly used for larger content mods on versions newer than 1.20.2.
 * [Fabric](https://minecraft.wiki/w/Mods/Fabric) - A Minecraft Modloader, commonly used for smaller mods and/or versions above 1.13.
-* [OptiFine](https://antifandom.com/ftb/wiki/OptiFine) - The old go-to mod for performance. OptiFine has been mostly been replaced by stuff like Sodium. [Refer to the OptiFine part of the next section for why I and much of the community recommend against OptiFine for newer versions of Minecraft](https://github.com/superpowers04/superpowers04/wiki/MC-Recommendations-On-What-To-Avoid#optifineon-114-and-above)
+* [OptiFine](https://antifandom.com/ftb/wiki/OptiFine) - The old go-to mod for performance. OptiFine has been mostly been replaced by stuff like Sodium. [Refer to the OptiFine part of the next section for why I and much of the community recommend against OptiFine for newer versions of Minecraft](MC-Recommendations-On-What-To-Avoid#optifineon-114-and-above)
 
 
 
 
-[[ Next - Recommendations On What To Avoid > ]](https://github.com/superpowers04/superpowers04/wiki/MC-Recommendations-On-What-To-Avoid)
+[[ Next - Recommendations On What To Avoid > ]](MC-Recommendations-On-What-To-Avoid)
