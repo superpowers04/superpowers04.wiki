@@ -1,12 +1,12 @@
 #!/bin/lua
 local files = io.popen('find ./'):read('*a')
 local headers = {
-	"## Minecraft Modding Information "
+	"Minecraft Modding Information"
 }
 local function linkify(name)
-	return name:gsub(' ','-'):gsub('.',function(a) return a:lower() end):gsub('[^-_a-z0-9]','')
+	return name:gsub(' ','-')
 end
-local link = "https://github.com/superpowers04/superpowers04/wiki/"
+local link = ""
 filelist = {}
 for file in files:gmatch('[^\n]+.md') do
 	filelist[#filelist+1] = file
