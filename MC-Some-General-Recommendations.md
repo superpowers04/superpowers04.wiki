@@ -1,6 +1,6 @@
 [[ < Previous - Recommendations On What To Avoid ]](MC-Recommendations-On-What-To-Avoid)
 
-<!-- name: General Recommendations -->
+<!-- NAME: General Recommendations -->
 <!-- NOINDEX -->
 
   > [!NOTE] 

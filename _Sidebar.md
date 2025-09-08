@@ -27,6 +27,7 @@ Minecraft Modding Information
 	* [Essential](MC-Recommendations-On-What-To-Avoid#Essential)
 	* [MCreator](MC-Recommendations-On-What-To-Avoid#MCreator)
 	* [The Vanilla Launcher](MC-Recommendations-On-What-To-Avoid#The-Vanilla-Launcher)
+* [General Recommendations](MC-Some-General-Recommendations)
 * [Why I Recommend Prism Launcher](MC-Why-I-Recommend-Prism-Launcher)
 * [Reasons to AVOID video guides](why-not-to-use-video-guides)
 
