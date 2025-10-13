@@ -82,10 +82,10 @@
 	If you really want to play the game, I'd really recommend purchasing it if you can(Especially as soon as you can since inflation is really hitting hard lately and prices are going up). If you really can't buy the game, look towards [luanti(Formerly Minetest)](https://www.luanti.org) or maybe use an open source launcher if you really must. Just be careful and **please don't expect support with pirated or cracked copies of the game**, refer to all of the reasons above for why Minecraft Community Support, Modded Minecraft and other Discord servers or communities CANNOT help with these launchers even if it wasn't against their rules(***Which it is***).
 * ### Curseforge
 	* Curseforge has had instances of weird practices like allowing illegal copies of Iris/Sodium for a while.
-	* Curseforge uses anti-competitive behaviors like [making it more difficult to install some mods on other launchers by forcing you to manually download the mods, which forces you to wait 5 seconds](CF_Blocking_Downloads_In_prism.png) and such
+	* Curseforge uses anti-competitive behaviors like [making it more difficult to install some mods on other launchers by forcing you to manually download the mods, which forces you to wait 5 seconds](https://git.gay/superpowers04/superpowers04/raw/branch/main/CF_Blocking_Downloads_In_prism.png) and such
 	* [Curseforge forced Modrinth to remove support for Curseforge mods from their modpacks](https://modrinth.com/news/article/modpack-changes)
 	* Curseforge has about 25% of my screen reserved for ads compared to maybe 5% from Modrinth. Prism Launcher doesn't and Modrinth's are small in the bottom right and *usually* for their own services opposed to Curseforge's google ads.
-		[Link to comparison I made. Note I have a pihole setup blocking ads so neither Modrinth nor curseforge are able to use Google ads](modrinthapp_vs_curseforge_ad_space.png)
+		[Link to comparison I made. Note I have a pihole setup blocking ads so neither Modrinth nor curseforge are able to use Google ads](https://git.gay/superpowers04/superpowers04/raw/branch/main/modrinthapp_vs_curseforge_ad_space.png)
 	* I'd **only** recommend using curseforge if you can't find a mod on Modrinth or MCArchive, for older versions of the game or if you have to. 
 	* \* If you do use curseforge, I'd recommend downloading the jar for the mod directly or using Prism and recommend against using their launcher
 
