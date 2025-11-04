@@ -4,7 +4,7 @@ local headers = {
 	"Minecraft Modding Information"
 }
 local function linkify(name)
-	return name:gsub(' ','-')
+	return name:gsub(' ','-'):gsub('(#.-)$',string.lower)
 end
 local link = ""
 filelist = {}
