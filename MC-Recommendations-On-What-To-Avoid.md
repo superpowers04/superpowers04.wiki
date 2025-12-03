@@ -94,8 +94,8 @@
 	* Has violated Minecraft's EULA several times in the past.
 	* Closed source, basically nobody can see the source code, This is really bad for mod compatibility, which should be a huge worry for a mod that used to be essential for your mod list.
 	* Can cause a lot of issues due to how it changes rendering.
- 	* Sodium/Embeddium provides far better performance, Iris/Oculus provide better shader support, and you can find alternatives with more features.
-	* Stole a bunch of features from MCPatcher, and STILL brags about making it obsolete on it's website TO THIS DAY(Aug-29-2024)
+ 	* Sodium or Embeddium provide far better performance, Iris or Oculus provide better shader support, and you can find alternatives with more features.
+	* Stole a bunch of features from MCPatcher, STILL bragging about making it obsolete on it's website TO THIS DAY(Dec 12th, 2025)
 		![image](https://github.com/user-attachments/assets/d63fe711-df59-4ed7-98f8-36c8346fc024)
 	* Refer to [Paid Custom Content](#paid-custom-content)
 	* \* Note, if you're using any Minecraft version belore 1.14, most mods usually expect OptiFine and I haven't really seen any alternatives. You might be able to find some backports of Sodium like [angelica](https://modrinth.com/mod/angelica) if you do some looking though
@@ -105,12 +105,12 @@
 	* It has a tendency to clutter logs with random errors that make it really really annoying to diagnose what's causing an issue. Usually if someone has essential installed, one of my first actions is to have them remove it and re-encounter the issue JUST so I can read their log
 	* It adds expensive cosmetics, refer to [Paid Custom Content](#paid-custom-content)
 	* https://notessential.blurry.gay is a good resource for reasons why not to use essential and some alternatives to it
-	* \* Refer to Figura or CPM [in Mod Recommendations](MC-Mod-Recommendations#random-stuff) for a *free* cosmetics alternative and refer to e4mc [in Mod Recommendations](MC-Mod-Recommendations#random-stuff) for hosting alternative
+	* \* Refer to [Figura or CPM in Mod Recommendations](MC-Mod-Recommendations#random-stuff) for *free* cosmetic alternatives and refer to [E4MC or Worldhost in Mod Recommendations](MC-Mod-Recommendations#random-stuff) for hosting alternative
 * ### MCreator
 	While there is technically nothing wrong with just using mcreator. I'd recommend against using it since: 
 	* It's known to generate really weird code
 	* It uses reflection in places it doesn't need to(Basically, reflection is really slow compared to just directly accessing things. Instead of just doing Object -> Field, it'll *i think* have to do something like Object -> Class -> getField -> Field )
-	* In my experience, usually mods made with it are more unstable than mods made directly in Java or Kotlin
+	* In my experience, usually mods made with it less stable or laggier than mods made directly in Java or Kotlin
 	If possible, I'd honestly recommend learning Java over using MCreator. 
 	[Fabric](https://fabricmc.net/develop/) and [Neoforge](https://docs.neoforged.net/docs/gettingstarted/) have guides and documentation for starting out
 	
