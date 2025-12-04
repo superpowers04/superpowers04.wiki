@@ -30,15 +30,21 @@ Terms often used when refering to Minecraft and/or Modding Minecraft. Many of th
 	* `%appdata%/roaming/.minecraft` for Windows
 	* `~/Library/Application Support/minecraft` for MacOS
 	* `~/.minecraft` for Linux
-	Other launchers will use different locations for your .minecraft, for example, Prism's portable install will store game files under Prism/Instances/INSTANCE/.minecraft
+	Other launchers will use different locations for your .minecraft, for example, Prism's portable install will store game files under Prism/Instances/INSTANCE/minecraft
 * Instance - A setup for Minecraft, usually specifies the location of the game's .minecraft, what ModLoader to use, it's JVM arguments, etc
 * [Modloader](https://minecraft.wiki/w/Modloader) - A modification to the game's jar file that allows the game to load mods. Usually from .minecraft/mods
+	* [Forge](https://minecraft.wiki/w/Mods/Forge) - A Minecraft Modloader, commonly used for larger content mods and/or versions below 1.13.
+	* [NeoForge](https://neoforged.net) - A Minecraft Modloader based off of Forge, commonly used for larger content mods on versions newer than 1.20.2.
+	* [Fabric](https://minecraft.wiki/w/Mods/Fabric) - A Modloader for Java games, commonly used for smaller mods and/or versions above 1.13.
 * [Mod](https://minecraft.wiki/w/Mods) - A file(usually a jar) that gets loaded by a ModLoader to edit or add to the game. Mods usually edit the game's code, provide a custom datapack, assets and more.
 * [Shaders/ShaderPack](https://minecraft.wiki/w/Shader) - A zip that usually adds effects to Minecraft like better shadows or reflections. Requires a mod that provides support for Shaders like Iris or Oculus
-* [Forge](https://minecraft.wiki/w/Mods/Forge) - A Minecraft Modloader, commonly used for larger content mods and/or versions below 1.13.
-* [NeoForge](https://neoforged.net) - A Minecraft Modloader based off of Forge, commonly used for larger content mods on versions newer than 1.20.2.
-* [Fabric](https://minecraft.wiki/w/Mods/Fabric) - A Minecraft Modloader, commonly used for smaller mods and/or versions above 1.13.
 * [OptiFine](https://antifandom.com/ftb/wiki/OptiFine) - The old go-to mod for performance. OptiFine has been mostly been replaced by stuff like Sodium. [Refer to the OptiFine part of the next section for why I and much of the community recommend against OptiFine for newer versions of Minecraft](MC-Recommendations-On-What-To-Avoid#optifineon-114-and-above)
+* [Spigot](https://www.spigotmc.org/wiki/about-spigot/) - A modification to Minecraft's Server jar that loads plugins and extends the base server with a mostly version independant [API](https://en.wikipedia.org/wiki/API) <!-- This is clunky, reword -->
+* [Plugin](https://minecraft.wiki/w/Plugins) - A jar file that gets loaded by a Plugin Loader like Spigot or Purpur to add to a server through an API. Plugins do not directly modify a server unlike Mods
+	* They can only be used on servers and can only do server sided things like adding functionality to commands or items.
+	* They are unable to directly add items, blocks, etc
+	* Due to how Bukkit, Spigot, Paper, Purpur, etc work, plugins will usually work between versions unlike mods, however massive changes(e.g 1.13 flattening or 1.20.5's components) usually cause SOME issues
+	* Purpur is a fork of Paper- which is a fork of Spigot which is a fork of Bukkit. Purpur can load most Paper, Spigot and Bukkit plugins however Spigot is unable to load Paper or Purpur plugins.
 
 
 
