@@ -44,6 +44,8 @@
 <a name="feather"></a>
 * ### Feather Client
 	* Steals mods/has stolen mods in the past and has modified them, which could cause issues and is definitely suspicious
+	* Directly modifies the vanilla client AND fabric(If you crash the game, the crashlog will explicitly state it's using Feather client's Fabric, which indicates that Fabric's name is being changed)
+	* Uses custom libraries
 	* Obfuscates code
 	* Refer to [Most "clients"](#clients)
 <a name="lunar"></a>
