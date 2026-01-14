@@ -8,7 +8,7 @@ I'd go by what you're expecting out of it
 * If you want a ton of content mods, use NeoForge on 1.20.2 and above or Forge on 1.20.1 and below. Forge usually doesn't get as many performance mods and might not run as well but it has plenty of content mods
 
 
-Ultimately it comes down to which mods you want to use. Some mods only work on Fabric, some on Forge and some of them work using Syntra connector on Forge.
+Ultimately it comes down to which mods you want to use. Some mods only work on Fabric, some on (Neo)Forge and some of them work using Syntra connector on (Neo)Forge.
 
 
 # Vulkan with VulkanMod
