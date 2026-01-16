@@ -57,7 +57,7 @@
 	* [Their privacy policy](https://www.lunarclient.com/privacy) is suspicious as hell, IF you plan on continuing to use lunar client for whatever reason, please please look at it and fully grasp what they're using. Like, A Minecraft client should NEVER need access to your Internet activity, geo-location, phone number, or home address?!?!?!?! WHY IS THIS IN LUNAR CLIENT'S PRIVACY POLICY??!?!?!?
 	* Refer to [Most "clients"](#most-clients-and-many-launchers)
 <a name="tlauncher"></a>
-* ### TLauncher(Seperate from ATLauncher)  <!-- hname: TLauncher hlink: tlauncher -->
+* ### TLauncher (Not ATLauncher)  <!-- hname: TLauncher hlink: tlauncher -->
 	* Steals mods
 	* FROM MY OWN PERSONAL TESTING, it installs suspicious certificates authorities(? I think, I genuinely can't remember) onto your computer. IF I am correct and the certificate authority thing is true, TLauncher can preform Man In The Middle attacks on your computer. [Computerphile has a video explaining how these work](https://www.youtube.com/watch?v=-enHfpHMBo4)
 	* Stole the name and some other drama with TL Legacy/TL Legacy Launcher
