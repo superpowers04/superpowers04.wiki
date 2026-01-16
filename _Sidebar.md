@@ -1,6 +1,6 @@
-Mirrors of this 'wiki':
-[git.gay](https://git.gay/superpowers04/superpowers04/wiki/MC-Info)
-[github.com](https://github.com/superpowers04/superpowers04/wiki/MC-Info)
+Mirrors of this 'wiki':<br>
+ [git.gay](https://git.gay/superpowers04/superpowers04/wiki/MC-Info)<br>
+ [github.com](https://github.com/superpowers04/superpowers04/wiki/MC-Info)<br>
 Minecraft Modding Information
 * [Info](MC-Info)
 * [Mod Recommendations](MC-Mod-Recommendations)
