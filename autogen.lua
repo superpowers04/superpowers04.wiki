@@ -2,8 +2,8 @@
 local files = io.popen('find ./'):read('*a')
 local headers = {
 	"Mirrors of this 'wiki':<br>",
-	" [git.gay](https://git.gay/superpowers04/superpowers04/wiki/MC-Info)<br>",
-	" [github.com](https://github.com/superpowers04/superpowers04/wiki/MC-Info)<br>",
+	"* [git.gay](https://git.gay/superpowers04/superpowers04/wiki/MC-Info)<br>",
+	"* [github](https://github.com/superpowers04/superpowers04/wiki/MC-Info)<br>",
 	"Minecraft Modding Information",
 }
 local function linkify(name)
