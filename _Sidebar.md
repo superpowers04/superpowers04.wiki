@@ -1,8 +1,11 @@
+Mirrors of this 'wiki':
+[git.gay](https://git.gay/superpowers04/superpowers04/wiki/MC-Info)
+[github.com](https://github.com/superpowers04/superpowers04/wiki/MC-Info)
 Minecraft Modding Information
 * [Info](MC-Info)
 * [Mod Recommendations](MC-Mod-Recommendations)
 	* [Which modloader to use](MC-Mod-Recommendations#Which-modloader-to-use)
-	* [Vulkan](MC-Mod-Recommendations#Vulkan)
+	* [VulkanMod](MC-Mod-Recommendations#vulkanmod)
 	* [Required](MC-Mod-Recommendations#Required)
 	* [Fabric Loader Only](MC-Mod-Recommendations#Fabric-Loader-Only)
 	* [Base Performance Mods](MC-Mod-Recommendations#Base-Performance-Mods)

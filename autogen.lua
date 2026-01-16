@@ -1,7 +1,10 @@
 #!/bin/lua
 local files = io.popen('find ./'):read('*a')
 local headers = {
-	"Minecraft Modding Information"
+	"Mirrors of this 'wiki':",
+	"[git.gay](https://git.gay/superpowers04/superpowers04/wiki/MC-Info)",
+	"[github.com](https://github.com/superpowers04/superpowers04/wiki/MC-Info)",
+	"Minecraft Modding Information",
 }
 local function linkify(name)
 	return name:gsub(' ','-'):gsub('(#.-)$',string.lower)

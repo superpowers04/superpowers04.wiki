@@ -10,8 +10,8 @@ I'd go by what you're expecting out of it
 
 Ultimately it comes down to which mods you want to use. Some mods only work on Fabric, some on (Neo)Forge and some of them work using Syntra connector on (Neo)Forge.
 
-
-# Vulkan with VulkanMod
+<a name="vulkanmod"></a>
+# Vulkan with VulkanMod  <!-- hname: VulkanMod hlink: vulkanmod -->
 
 Minecraft(As of 1.21.10) mostly relies on OpenGL, OpenGL doesn't provide the best performance with modern hardware.<br>
 [VulkanMod](https://modrinth.com/mod/vulkanmod) is a mod that rewrites Minecraft's rendering to use Vulkan instead of OpenGL. This can net a MASSIVE improvement in FPS on newer hardware. [BUT a lot of mods will NOT support Vulkan](https://github.com/xCollateral/VulkanMod/wiki/Incompatible-mods), shaders are not compatible as they're OpenGL specific, and older graphics cards lack Vulkan support.<br>
