@@ -75,7 +75,7 @@ Mods that can help with performance but might have incompatibilities or whatever
 OptiFine features ported over to Sodium and Iris
  * [Puzzle](https://modrinth.com/mod/puzzle) -- A mod that adds some OptiFine features, an API and some other things
  * [Animatica](https://modrinth.com/mod/animatica) -- Support for OptiFine/MCPatcher's animated textures
- * [Entity Texture Features (ETF)](https://modrinth.com/mod/entity-model-features) -- Support for random textures on entities, and some other things
+ * [Entity Texture Features (ETF)](https://modrinth.com/mod/entitytexturefeatures) -- Support for random textures on entities, and some other things
  * [Entity Model Features (EMF)](https://modrinth.com/mod/entity-model-features) -- Support for OptiFine Custom Entity models(Requires ETF)
  * [CIT Resewn](https://modrinth.com/mod/cit-resewn) -- MCPatcher/OptiFine CIT features(Basically the custom textures depending on item nbt instead of just id)
  * [Zoomify](https://modrinth.com/mod/zoomify) -- A mod that allows you to zoom (Requires YACL)
@@ -90,9 +90,15 @@ Some of these mods also provide alternatives to the `Recommendations on what to 
  * [Customizable Player Models](https://modrinth.com/plugin/custom-player-models) -- A client+server sided mod that allows you to use custom models made using it's built-in model editor. It can be easier to use than Figura but Figura provides more customizablity with it's lua support. CPM and Figura can both be installed at the same time but you should only equip models from one of them 
  * [Ears](https://modrinth.com/mod/ears) - "Ears is a mod that adds ears, snouts, tails, horns, wings, and more to the player.", It uses the blank space in your skin to work [which you can setup using it's manipulator](https://ears.y2k.diy/manipulator/). Meaning as long as your skin is setup correctly, anyone with the mod will see your Ears model. If you'd like a chest, [you can follow this guide](https://gist.github.com/sylv256/a96b2c369e48ba50d9ed4d175033c693)
  * [No Chat Reports](https://modrinth.com/mod/no-chat-reports) -- "This mod strips cryptographic signatures that since 1.19 are attached to every message sent in the chat. Removing them makes it impossible to track and associate your chat messages with your Minecraft and, by extension, Microsoft account." TL;DR: Removes the thing required to allow your chat messages to be reported to Microsoft/Mojang. ***Note, you might need to disable this on some servers***
- * [World Host](https://modrinth.com/mod/world-host) -- Replacement for Essential's multiplayer. It can be used either serversided or both ends can use it with a friends list system. I have personally not tried this mod
- * [E4MC](https://modrinth.com/mod/e4mc) -- Replacement for Essential's multiplayer. It's serversided and far more lightweight
- * [Custom Lan](https://modrinth.com/mod/custom-lan) -- A mod that adds a bunch of options for hosting a world. It supports tunnelling (Note I haven't tested this mod myself)
- * [LAN World Plug-n-Play](https://modrinth.com/mod/mcwifipnp) -- A mod that automatically port-forwards your lan world using UPnP (Note I haven't tested this mod myself)
  * [ViaFabric](https://modrinth.com/mod/viafabric)/[ViaFabricPlus](https://modrinth.com/mod/viafabricplus) -- A mod that allows you to join servers of different versions. Note that this does a lot of packet manipulation and can be seen as cheating or trigger anticheats on some servers like Hypixel. ViaFabric has less support than ViaFabricPlus but is more stable and updates faster in my experience
 
+<a name="multiplayer_hosting"></a>
+# Hosting worlds to play with friends <!-- hname: Hosting worlds to play with friends hlink: multiplayer_hosting -->
+A lot of people use Essential for this, but you can refer to [Recommendations On What To Avoid > Essential](MC-Recommendations-On-What-To-Avoid#essential) for reasons why I advise against it.<br>
+You can find some alternatives below:
+ * [E4MC](https://modrinth.com/mod/e4mc) -- Replacement for Essential's multiplayer. It's serversided and far more lightweight
+ * [World Host](https://modrinth.com/mod/world-host) -- Replacement for Essential's multiplayer. It can be used either serversided or both ends can use it with a friends list system (Note: I haven't tested this mod myself)
+ * [Custom Lan](https://modrinth.com/mod/custom-lan) -- A mod that adds a bunch of options for hosting a world. It supports tunnelling (Note: I haven't tested this mod myself)
+ * [LAN World Plug-n-Play](https://modrinth.com/mod/mcwifipnp) -- A mod that automatically port-forwards your lan world using UPnP (Note: I haven't tested this mod myself)
+ * [Playit.gg](https://playit.gg/) -- While not a mod, you can publish a singleplayer world/server to port 25565 and use this with a singleplayer world/lan server (Note: I haven't tested this program myself)
+ * [ngrok](https://ngrok.com/) -- While not a mod, you can publish a singleplayer world/server to port 25565 and use this with a singleplayer world/lan server

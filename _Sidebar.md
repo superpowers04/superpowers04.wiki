@@ -1,6 +1,6 @@
 Mirrors of this 'wiki':<br>
- [git.gay](https://git.gay/superpowers04/superpowers04/wiki/MC-Info)<br>
- [github.com](https://github.com/superpowers04/superpowers04/wiki/MC-Info)<br>
+* [git.gay](https://git.gay/superpowers04/superpowers04/wiki/MC-Info)<br>
+* [github](https://github.com/superpowers04/superpowers04/wiki/MC-Info)<br>
 Minecraft Modding Information
 * [Info](MC-Info)
 * [Mod Recommendations](MC-Mod-Recommendations)
@@ -12,6 +12,7 @@ Minecraft Modding Information
 	* [Extra Performance Stuff](MC-Mod-Recommendations#Extra-Performance-Stuff)
 	* [OptiFine features](MC-Mod-Recommendations#OptiFine-features)
 	* [Random stuff](MC-Mod-Recommendations#Random-stuff)
+	* [Hosting W/O ](MC-Mod-Recommendations#multiplayer_hosting)
 * [Term Glossary](MC-Modding-Term-Glossary)
 * [Recommendations On What To Avoid](MC-Recommendations-On-What-To-Avoid)
 	* [Most Mod Download Websites](MC-Recommendations-On-What-To-Avoid#mod-sites)

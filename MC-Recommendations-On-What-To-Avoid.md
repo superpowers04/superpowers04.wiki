@@ -10,7 +10,7 @@
 	* Conflicts with the internet, and can cause issues with authentication
 	* I've personally had it mess up my network drivers since it installs a network driver to function
 	* Acts as a VPN
-	* See [E4MC](https://modrinth.com/mod/e4mc) or [playit.gg](https://playit.gg) for alternatives
+	* See [Mod Recommendations > Hosting worlds to play with friends](MC-Mod-Recommendations#multiplayer_hosting) for hosting alternatives
 
 <a name="vpn"></a>
 * ### Literally any VPN
@@ -104,10 +104,10 @@
 * ### Essential
 	* Most mods that require this will force install it into your Minecraft instance without any consent and doesn't even ask you, in my experience
 	* In my experience every time I've used it, it has installed itself to a seperate folder and you have to go hunting in your .minecraft folder
-	* It has a tendency to clutter logs with random errors that make it really really annoying to diagnose what's causing an issue. Usually if someone has essential installed, one of my first actions is to have them remove it and re-encounter the issue JUST so I can read their log
+	* It has a tendency to clutter logs with errors that make it really really annoying to diagnose what's causing an issue. Usually if someone has essential installed, one of my first actions is to have them remove it and re-encounter the issue JUST so I can read their log
 	* It adds expensive cosmetics, refer to [Paid Custom Content](#paid-custom-content)
 	* https://notessential.blurry.gay is a good resource for reasons why not to use essential and some alternatives to it
-	* \* Refer to [Figura or CPM in Mod Recommendations](MC-Mod-Recommendations#random-stuff) for *free* cosmetic alternatives and refer to [E4MC or Worldhost in Mod Recommendations](MC-Mod-Recommendations#random-stuff) for hosting alternative
+	* \* Refer to [Figura or CPM in Mod Recommendations](MC-Mod-Recommendations#random-stuff) for *free* cosmetic alternatives and refer to [Mod Recommendations > Hosting worlds to play with friends](MC-Mod-Recommendations#multiplayer_hosting) for hosting alternatives
 * ### MCreator
 	While there is technically nothing wrong with just using mcreator. I'd recommend against using it since: 
 	* It's known to generate really weird code
